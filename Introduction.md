@@ -1,4 +1,4 @@
-## What is Augmented Reality ?
+## What is Augmented Reality 
 
 Augmented Reality or AR is a view of the physical, real world environment that is augmented or enhanced by synthetic computer generated elements.
 
