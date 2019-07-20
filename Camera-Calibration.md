@@ -31,14 +31,11 @@ of the distortion model[2].
 
 ## References
 [1] 2015. [Online]. Available: http://www.vision.caltech.edu/bouguetj/calibdoc/htmls/parameters.html
-[2] 2018. [Online]. Available: https://docs.opencv.org/3.4.3/dc/dbb/tutorial
-py calibration.html
-[3] Z. Zhang, “A flexible new technique for camera calibration,” IEEE Trans.
-Pattern Anal. Mach. Intell., vol. 22, pp. 1330–1334, 2000.
-[4] W. Burger, “Zhangs camera calibration algorithm: In-depth tutorial and
-implementation,” University of Applied Sciences Upper Austria, School
-of Informatics, Communications and Media, Dept. of Digital Media,
-Hagenberg, Austria, Tech. Rep. HGB16-05, May 2016. [Online]. Available:
-http://staff.fh-hagenberg.at/burger/
-[5] 2014. [Online]. Available: https://fivedots.coe.psu.ac.th/∼ad/jg/nuiN13/
-depthProcessing.pdf
+
+[2] 2018. [Online]. Available: https://docs.opencv.org/3.4.3/dc/dbb/tutorial_py_calibration.html
+
+[3] Z. Zhang, “A flexible new technique for camera calibration,” IEEE Trans. Pattern Anal. Mach. Intell., vol. 22, pp. 1330–1334, 2000.
+
+[4] W. Burger, “Zhangs camera calibration algorithm: In-depth tutorial and implementation,” University of Applied Sciences Upper Austria, School of Informatics, Communications and Media, Dept. of Digital Media, Hagenberg, Austria, Tech. Rep. HGB16-05, May 2016. [Online]. Available: http://staff.fh-hagenberg.at/burger/
+
+[5] 2014. [Online]. Available: https://fivedots.coe.psu.ac.th/∼ad/jg/nuiN13/depthProcessing.pdf
