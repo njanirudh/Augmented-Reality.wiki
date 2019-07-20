@@ -1,4 +1,4 @@
-### Introduction
+## Introduction
 
 Calibration of the camera is the method in computer vision to find the properties of the camera hardware. It is a major prerequisite for performing any type of measurement using camera or 3D projections and reconstructions. Three specific kinds of camera calibration techniques exists :
 
@@ -28,3 +28,17 @@ of the distortion model[2].
 4. There are no particular number of images that must be used for the calibration. According to the paper by [3] it is given that ”...the camera to observe a planar pattern from a few (at least two) different orientations”. But OpenCV recommends atleast 10 images to get a very reasonably good calibration parameters.
 
 5. For a fixed camera the intrinsic parameters can be reused for capturing multiple images. It is very important to fix the camera focus before capturing the images for calibration task.
+
+## References
+[1] 2015. [Online]. Available: http://www.vision.caltech.edu/bouguetj/calibdoc/htmls/parameters.html
+[2] 2018. [Online]. Available: https://docs.opencv.org/3.4.3/dc/dbb/tutorial
+py calibration.html
+[3] Z. Zhang, “A flexible new technique for camera calibration,” IEEE Trans.
+Pattern Anal. Mach. Intell., vol. 22, pp. 1330–1334, 2000.
+[4] W. Burger, “Zhangs camera calibration algorithm: In-depth tutorial and
+implementation,” University of Applied Sciences Upper Austria, School
+of Informatics, Communications and Media, Dept. of Digital Media,
+Hagenberg, Austria, Tech. Rep. HGB16-05, May 2016. [Online]. Available:
+http://staff.fh-hagenberg.at/burger/
+[5] 2014. [Online]. Available: https://fivedots.coe.psu.ac.th/∼ad/jg/nuiN13/
+depthProcessing.pdf
